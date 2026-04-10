@@ -1,0 +1,4 @@
+Emilio Gonzalez, City and Regional Planning Major, 3rd Year
+Version control is a way of checking previous versions of your work
+A repository is where a file is stored
+I plan on learning more of the basics of GitHub
